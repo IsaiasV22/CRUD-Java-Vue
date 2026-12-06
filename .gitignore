@@ -1,0 +1,19 @@
+# Dependencias y compilados
+node_modules/
+target/
+dist/
+
+# Secretos y configuración local
+.env
+.env.*
+config/
+
+# Herramientas de IA (solo lo personal o generado)
+.claude/settings.local.json
+.github/modernize/
+
+# IDE y sistema
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
