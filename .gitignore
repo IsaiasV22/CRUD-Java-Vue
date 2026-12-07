@@ -6,7 +6,7 @@ dist/
 # Secretos y configuración local
 .env
 .env.*
-config/
+/config/
 
 # Herramientas de IA (solo lo personal o generado)
 .claude/settings.local.json
